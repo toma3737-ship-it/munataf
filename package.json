@@ -1,0 +1,1 @@
+{"name":"munataf-magazine","private":true,"version":"0.1.0","type":"module","devDependencies":{"wrangler":"^4.0.0"},"scripts":{"dev":"wrangler pages dev .","deploy":"wrangler pages deploy ."}}
