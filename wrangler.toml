@@ -3,13 +3,3 @@ compatibility_date = "2026-12-14"
 
 [assets]
 directory = "./"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "munataf-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
-migrations_dir = "migrations"
-
-[vars]
-# Set SESSION_SECRET and ADMIN_PASSWORD_HASH as encrypted secrets using Wrangler.
-
