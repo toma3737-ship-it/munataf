@@ -1,6 +1,8 @@
-name = "munataf-magazine"
+name = "munataf"
 compatibility_date = "2026-12-14"
-pages_build_output_dir = "."
+
+[assets]
+directory = "./"
 
 [[d1_databases]]
 binding = "DB"
@@ -10,3 +12,4 @@ migrations_dir = "migrations"
 
 [vars]
 # Set SESSION_SECRET and ADMIN_PASSWORD_HASH as encrypted secrets using Wrangler.
+
